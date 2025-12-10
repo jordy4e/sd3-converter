@@ -1,0 +1,7 @@
+# SD3 Converter Dependencies
+
+# Runtime dependencies
+eel>=0.16.0
+
+# Build dependencies (for creating standalone executables)
+pyinstaller>=6.0.0

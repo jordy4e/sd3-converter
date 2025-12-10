@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ממיר SD3 - שחייני הנגב</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="/eel.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <img src="logo.png" alt="שחייני הנגב" class="logo-image" onerror="this.style.display='none'">
+                <div class="logo-text">
+                    <h1>ממיר SD3</h1>
+                    <span class="subtitle">שחייני הנגב</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Progress Steps -->
+        <nav class="progress-bar">
+            <div class="progress-track">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <div class="steps">
+                <div class="step active" data-step="1" onclick="navigateToStep(1)">
+                    <div class="step-circle">1</div>
+                    <span class="step-label">העלאת קבצים</span>
+                </div>
+                <div class="step" data-step="2" onclick="navigateToStep(2)">
+                    <div class="step-circle">2</div>
+                    <span class="step-label">פרטי התחרות</span>
+                </div>
+                <div class="step" data-step="3" onclick="navigateToStep(3)">
+                    <div class="step-circle">3</div>
+                    <span class="step-label">תצוגה מקדימה</span>
+                </div>
+                <div class="step" data-step="4" onclick="navigateToStep(4)">
+                    <div class="step-circle">4</div>
+                    <span class="step-label">הורדה</span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content - Wizard Steps -->
+        <main class="wizard-content">
+            
+            <!-- Step 1: File Upload -->
+            <section class="wizard-step active" id="step-1">
+                <div class="step-header">
+                    <h2>העלאת קבצי לוגליג</h2>
+                    <p>העלה את שלושת הקבצים מהמערכת</p>
+                </div>
+                
+                <div class="files-grid">
+                    <!-- Lstconc -->
+                    <div class="file-card" id="card-lstconc">
+                        <input type="file" id="file-lstconc" accept=".txt,.csv" hidden>
+                        <div class="file-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                        <p class="file-desc">Lstconc.txt</p>
+                        <h3>מתחרים</h3>
+                        <div class="drop-zone" id="dropzone-lstconc" data-filetype="lstconc">
+                            <div class="drop-content">
+                                <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                    <polyline points="17 8 12 3 7 8"/>
+                                    <line x1="12" y1="3" x2="12" y2="15"/>
+                                </svg>
+                                <span>לחץ לבחירה</span>
+                            </div>
+                            <div class="file-selected">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                                <span class="selected-name" id="filename-lstconc"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Lstrace -->
+                    <div class="file-card" id="card-lstrace">
+                        <input type="file" id="file-lstrace" accept=".txt,.csv" hidden>
+                        <div class="file-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                        </div>
+                        <p class="file-desc">Lstrace.txt</p>
+                        <h3>מקצים</h3>
+                        <div class="drop-zone" id="dropzone-lstrace" data-filetype="lstrace">
+                            <div class="drop-content">
+                                <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                    <polyline points="17 8 12 3 7 8"/>
+                                    <line x1="12" y1="3" x2="12" y2="15"/>
+                                </svg>
+                                <span>לחץ לבחירה</span>
+                            </div>
+                            <div class="file-selected">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                                <span class="selected-name" id="filename-lstrace"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Lststart -->
+                    <div class="file-card" id="card-lststart">
+                        <input type="file" id="file-lststart" accept=".txt,.csv" hidden>
+                        <div class="file-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="8" y1="6" x2="21" y2="6"/>
+                                <line x1="8" y1="12" x2="21" y2="12"/>
+                                <line x1="8" y1="18" x2="21" y2="18"/>
+                                <line x1="3" y1="6" x2="3.01" y2="6"/>
+                                <line x1="3" y1="12" x2="3.01" y2="12"/>
+                                <line x1="3" y1="18" x2="3.01" y2="18"/>
+                            </svg>
+                        </div>
+                        <p class="file-desc">Lststart.txt</p>
+                        <h3>סדר הזנקה</h3>
+                        <div class="drop-zone" id="dropzone-lststart" data-filetype="lststart">
+                            <div class="drop-content">
+                                <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                    <polyline points="17 8 12 3 7 8"/>
+                                    <line x1="12" y1="3" x2="12" y2="15"/>
+                                </svg>
+                                <span>לחץ לבחירה</span>
+                            </div>
+                            <div class="file-selected">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                                <span class="selected-name" id="filename-lststart"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 2: Meet Details -->
+            <section class="wizard-step" id="step-2">
+                <div class="step-header">
+                    <h2>פרטי התחרות</h2>
+                    <p>הזן את פרטי התחרות שיופיעו בקובץ</p>
+                </div>
+
+                <div class="form-container">
+                    <div class="form-group large">
+                        <label for="meet-name">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 20h9"/>
+                                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                            </svg>
+                            שם התחרות
+                        </label>
+                        <input type="text" id="meet-name" value="ליגה שחייני הנגב" placeholder="לדוגמה: גביע האביב 2025">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="facility">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                                    <polyline points="9 22 9 12 15 12 15 22"/>
+                                </svg>
+                                מקום / בריכה
+                            </label>
+                            <input type="text" id="facility" value="בריכת שער הנגב" placeholder="לדוגמה: בריכת הפועל">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="city">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                                עיר
+                            </label>
+                            <input type="text" id="city" value="שער הנגב" placeholder="לדוגמה: אילת">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="meet-date">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                    <line x1="16" y1="2" x2="16" y2="6"/>
+                                    <line x1="8" y1="2" x2="8" y2="6"/>
+                                    <line x1="3" y1="10" x2="21" y2="10"/>
+                                </svg>
+                                תאריך התחרות
+                            </label>
+                            <input type="date" id="meet-date">
+                        </div>
+
+                        <div class="form-group">
+                            <label>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M2 12h6l3-9 3 18 3-9h5"/>
+                                </svg>
+                                סוג בריכה
+                            </label>
+                            <div class="toggle-group">
+                                <button type="button" class="toggle-btn active" data-value="S" onclick="selectCourse('S')">
+                                    <span class="toggle-value">25 מ'</span>
+                                    <span class="toggle-label">בריכה קצרה</span>
+                                </button>
+                                <button type="button" class="toggle-btn" data-value="L" onclick="selectCourse('L')">
+                                    <span class="toggle-value">50 מ'</span>
+                                    <span class="toggle-label">בריכה ארוכה</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 3: Preview -->
+            <section class="wizard-step" id="step-3">
+                <div class="step-header">
+                    <h2>תצוגה מקדימה</h2>
+                    <p>בדוק את הנתונים לפני ההמרה</p>
+                </div>
+
+                <div class="preview-container">
+                    <!-- Stats Cards -->
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon swimmers">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                    <circle cx="9" cy="7" r="4"/>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                </svg>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-value" id="stat-swimmers">0</span>
+                                <span class="stat-label">שחיינים</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon events">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-value" id="stat-events">0</span>
+                                <span class="stat-label">מקצים</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon teams">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                    <path d="M2 17l10 5 10-5"/>
+                                    <path d="M2 12l10 5 10-5"/>
+                                </svg>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-value" id="stat-teams">0</span>
+                                <span class="stat-label">קבוצות</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon entries">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="8" y1="6" x2="21" y2="6"/>
+                                    <line x1="8" y1="12" x2="21" y2="12"/>
+                                    <line x1="8" y1="18" x2="21" y2="18"/>
+                                    <line x1="3" y1="6" x2="3.01" y2="6"/>
+                                    <line x1="3" y1="12" x2="3.01" y2="12"/>
+                                    <line x1="3" y1="18" x2="3.01" y2="18"/>
+                                </svg>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-value" id="stat-entries">0</span>
+                                <span class="stat-label">רישומים</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Validation Alerts -->
+                    <div class="validation-section">
+                        <div class="validation-header">
+                            <h4>בדיקת תקינות</h4>
+                            <span class="validation-count" id="validation-count"></span>
+                        </div>
+                        <div class="validation-alerts" id="validation-alerts"></div>
+                    </div>
+
+                    <!-- Search Bar -->
+                    <div class="search-bar">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                        </svg>
+                        <input type="text" id="search-input" placeholder="חיפוש בכל הטבלאות..." oninput="filterTables()">
+                        <button class="clear-search" id="clear-search" onclick="clearSearch()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="18" y1="6" x2="6" y2="18"/>
+                                <line x1="6" y1="6" x2="18" y2="18"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Preview Tabs -->
+                    <div class="preview-tabs">
+                        <button class="tab-btn active" onclick="showPreviewTab('swimmers')">שחיינים</button>
+                        <button class="tab-btn" onclick="showPreviewTab('events')">מקצים</button>
+                        <button class="tab-btn" onclick="showPreviewTab('teams')">קבוצות</button>
+                        <button class="tab-btn" onclick="showPreviewTab('raw')">SD3 גולמי</button>
+                    </div>
+
+                    <!-- Preview Tables -->
+                    <div class="preview-panel active" id="preview-swimmers">
+                        <table class="preview-table">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>מזהה</th>
+                                    <th>שם משפחה</th>
+                                    <th>שם פרטי</th>
+                                    <th>שנת לידה</th>
+                                    <th>קבוצה</th>
+                                </tr>
+                            </thead>
+                            <tbody id="table-swimmers"></tbody>
+                        </table>
+                    </div>
+
+                    <div class="preview-panel" id="preview-events">
+                        <table class="preview-table">
+                            <thead>
+                                <tr>
+                                    <th>מקצה</th>
+                                    <th>מרחק</th>
+                                    <th>סגנון</th>
+                                    <th>קטגוריה</th>
+                                    <th>מספר מקצים</th>
+                                </tr>
+                            </thead>
+                            <tbody id="table-events"></tbody>
+                        </table>
+                    </div>
+
+                    <div class="preview-panel" id="preview-teams">
+                        <table class="preview-table">
+                            <thead>
+                                <tr>
+                                    <th>קוד</th>
+                                    <th>שם קבוצה</th>
+                                    <th>מספר שחיינים</th>
+                                </tr>
+                            </thead>
+                            <tbody id="table-teams"></tbody>
+                        </table>
+                    </div>
+
+                    <div class="preview-panel" id="preview-raw">
+                        <div class="raw-preview">
+                            <pre id="raw-content"></pre>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 4: Download -->
+            <section class="wizard-step" id="step-4">
+                <div class="step-header">
+                    <h2>ההמרה הושלמה!</h2>
+                    <p>הקובץ מוכן להורדה</p>
+                </div>
+
+                <div class="success-container">
+                    <div class="success-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                    
+                    <div class="success-stats">
+                        <p>נוצר קובץ SD3 עם <span id="final-records">0</span> רשומות</p>
+                    </div>
+
+                    <div class="download-box">
+                        <div class="file-preview">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                <polyline points="14 2 14 8 20 8"/>
+                                <line x1="16" y1="13" x2="8" y2="13"/>
+                                <line x1="16" y1="17" x2="8" y2="17"/>
+                            </svg>
+                            <span id="download-filename">meet_output.sd3</span>
+                        </div>
+                        
+                        <button class="download-btn" id="download-btn" onclick="downloadFile()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                <polyline points="7 10 12 15 17 10"/>
+                                <line x1="12" y1="15" x2="12" y2="3"/>
+                            </svg>
+                            הורד קובץ SD3
+                        </button>
+                    </div>
+
+                    <div class="next-steps">
+                        <h4>השלבים הבאים:</h4>
+                        <ol>
+                            <li>פתח את Hy-Tek Meet Manager</li>
+                            <li>File → Import → SDIF (.SD3)</li>
+                            <li>בחר את הקובץ שהורדת</li>
+                            <li>עקוב אחר ההוראות</li>
+                        </ol>
+                    </div>
+
+                    <button class="new-convert-btn" onclick="startOver()">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="1 4 1 10 7 10"/>
+                            <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/>
+                        </svg>
+                        התחל המרה חדשה
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Navigation Buttons -->
+        <footer class="wizard-nav">
+            <button class="nav-btn prev" id="prev-btn" onclick="prevStep()" disabled>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="9 18 15 12 9 6"/>
+                </svg>
+                הקודם
+            </button>
+            <button class="nav-btn next" id="next-btn" onclick="nextStep()">
+                הבא
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15 18 9 12 15 6"/>
+                </svg>
+            </button>
+        </footer>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loading-overlay">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <p id="loading-text">טוען...</p>
+        </div>
+    </div>
+
+    <!-- Error Toast -->
+    <div class="toast" id="toast">
+        <span class="toast-message" id="toast-message"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
