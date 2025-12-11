@@ -1,0 +1,335 @@
+Loglig Exploration Results
+Generated: 2025-12-11T08:35:44.364354
+======================================================================
+
+======================================================================
+🔒 SAFE READ-ONLY LOGLIG EXPLORER
+======================================================================
+⚠️ Safety: Only GET requests, no modifications
+📅 Time: 2025-12-11 08:35:38
+======================================================================
+🔐 Logging in...
+✅ Login successful!
+   💾 Session saved for future use!
+
+======================================================================
+📋 WorkerHome - All Links
+======================================================================
+
+Found 58 links:
+
+ 1. Text: ראשי
+    href: /
+
+ 2. Text: חפש
+    href: /Search
+
+ 3. Text: התנתק
+    href: /Common/Logout
+
+ 4. Text: 
+    href: /
+
+ 5. Text: פרופיל שחקן/ית
+    href: /PlayerHome
+    class: v2-btn v2-btn-default v2-btn-content v2-min-rounded
+
+ 6. Text: 
+    href: /Clubs/Edit/17738?seasonId=1715&unionId=67&showAlerts=true&roleType=clubmgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+ 7. Text: 
+    href: /Leagues/Edit/13323?seasonId=1715&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+ 8. Text: 
+    href: /Leagues/Edit/13513?seasonId=1715&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+ 9. Text: 
+    href: /Leagues/Edit/13508?seasonId=1715&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+10. Text: 
+    href: /Leagues/Edit/13519?seasonId=1715&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+11. Text: 
+    href: /Leagues/Edit/13690?seasonId=1715&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+12. Text: 
+    href: /Clubs/Edit/14387?seasonId=1605&unionId=67&showAlerts=true&roleType=clubmgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+13. Text: 
+    href: /Leagues/Edit/11377?seasonId=1605&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+14. Text: 
+    href: /Leagues/Edit/11406?seasonId=1605&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+15. Text: 
+    href: /Leagues/Edit/11425?seasonId=1605&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+16. Text: 
+    href: /Leagues/Edit/11426?seasonId=1605&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+17. Text: 
+    href: /Leagues/Edit/11552?seasonId=1605&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+18. Text: 
+    href: /Leagues/Edit/11841?seasonId=1605&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+19. Text: 
+    href: /Leagues/Edit/12105?seasonId=1605&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+20. Text: 
+    href: /Leagues/Edit/12106?seasonId=1605&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+21. Text: 
+    href: /Leagues/Edit/12283?seasonId=1605&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+22. Text: 
+    href: /Leagues/Edit/12397?seasonId=1605&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+23. Text: 
+    href: /Leagues/Edit/12450?seasonId=1605&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+24. Text: 
+    href: /Leagues/Edit/12574?seasonId=1605&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+25. Text: 
+    href: /Leagues/Edit/12772?seasonId=1605&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+26. Text: 
+    href: /Clubs/Edit/11421?seasonId=1533&unionId=67&showAlerts=true&roleType=clubmgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+27. Text: 
+    href: /Clubs/Edit/11511?seasonId=1533&unionId=67&showAlerts=true&roleType=clubmgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+28. Text: 
+    href: /Leagues/Edit/9463?seasonId=1533&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+29. Text: 
+    href: /Leagues/Edit/9521?seasonId=1533&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+30. Text: 
+    href: /Leagues/Edit/10477?seasonId=1533&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+31. Text: 
+    href: /Leagues/Edit/10817?seasonId=1533&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+32. Text: 
+    href: /Clubs/Edit/9526?seasonId=1396&unionId=67&showAlerts=true&roleType=clubmgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+33. Text: 
+    href: /Clubs/Edit/9617?seasonId=1396&unionId=67&showAlerts=true&roleType=clubmgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+34. Text: 
+    href: /Leagues/Edit/7576?seasonId=1396&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+35. Text: 
+    href: /Leagues/Edit/7606?seasonId=1396&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+36. Text: 
+    href: /Leagues/Edit/7625?seasonId=1396&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+37. Text: 
+    href: /Leagues/Edit/7685?seasonId=1396&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+38. Text: 
+    href: /Leagues/Edit/7825?seasonId=1396&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+39. Text: 
+    href: /Leagues/Edit/8173?seasonId=1396&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+40. Text: 
+    href: /Leagues/Edit/8432?seasonId=1396&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+41. Text: 
+    href: /Leagues/Edit/8654?seasonId=1396&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+42. Text: 
+    href: /Leagues/Edit/8727?seasonId=1396&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+43. Text: 
+    href: /Leagues/Edit/8725?seasonId=1396&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+44. Text: 
+    href: /Leagues/Edit/8817?seasonId=1396&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+45. Text: 
+    href: /Clubs/Edit/6481?seasonId=1284&unionId=67&showAlerts=true&roleType=clubmgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+46. Text: 
+    href: /Leagues/Edit/5930?seasonId=1284&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+47. Text: 
+    href: /Leagues/Edit/5923?seasonId=1284&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+48. Text: 
+    href: /Leagues/Edit/5968?seasonId=1284&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+49. Text: 
+    href: /Leagues/Edit/5969?seasonId=1284&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+50. Text: 
+    href: /Leagues/Edit/6070?seasonId=1284&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+51. Text: 
+    href: /Leagues/Edit/6079?seasonId=1284&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+52. Text: 
+    href: /Leagues/Edit/6424?seasonId=1284&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+53. Text: 
+    href: /Leagues/Edit/6425?seasonId=1284&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+54. Text: 
+    href: /Leagues/Edit/6696?seasonId=1284&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+55. Text: 
+    href: /Leagues/Edit/6753?seasonId=1284&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+56. Text: 
+    href: /Leagues/Edit/6773?seasonId=1284&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+57. Text: 
+    href: /Clubs/Edit/7343?seasonId=1284&unionId=67&showAlerts=true&roleType=clubmgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+58. Text: 
+    href: /Leagues/Edit/6878?seasonId=1284&roleType=leaguemgr
+    class: v2-btn-arrow-left v2-min-rounded-2 v2-inline-block
+
+
+======================================================================
+🏊 Looking for Competition Data in Tables
+======================================================================
+
+Found 1 table(s)
+
+📊 Table 1:
+   Rows: 54
+   Row 0: ['התאחדות', 'מרכז ספורט', 'שם הענף', 'איגוד', 'שם אגודה', 'שם תחרות', 'תאריך התחלה', 'תאריך סיום']
+   Row 1: ['', '', 'שחייה', 'איגוד השחייה בישראל', 'הפועל שחייני הנגב', '', '', '']
+         Links: ['/Clubs/Edit/17738?seasonId=1715&unionId=67&showAlerts=true&roleType=clubmgr']
+   Row 2: ['', '', 'שחייה', 'איגוד השחייה בישראל', '', 'ליגה מס 1 צעירים מחוז דרו', '18/10/2025', '18/10/2025']
+         Links: ['/Leagues/Edit/13323?seasonId=1715&roleType=leaguemgr']
+   Row 3: ['', '', 'שחייה', 'איגוד השחייה בישראל', '', 'ליגה מס 3- נוער ובוגרים ש', '28/11/2025', '28/11/2025']
+         Links: ['/Leagues/Edit/13513?seasonId=1715&roleType=leaguemgr']
+   Row 4: ['', '', 'שחייה', 'איגוד השחייה בישראל', '', 'ליגה מס 2 -צעירים שער הנג', '15/11/2025', '15/11/2025']
+         Links: ['/Leagues/Edit/13508?seasonId=1715&roleType=leaguemgr']
+   Row 5: ['', '', 'שחייה', 'איגוד השחייה בישראל', '', 'ליגה מס 2 נוער ובוגרים קר', '08/11/2025', '08/11/2025']
+         Links: ['/Leagues/Edit/13519?seasonId=1715&roleType=leaguemgr']
+   Row 6: ['', '', 'שחייה', 'איגוד השחייה בישראל', '', 'ליגה מס 3 צעירים מחוז דרו', '13/12/2025', '13/12/2025']
+         Links: ['/Leagues/Edit/13690?seasonId=1715&roleType=leaguemgr']
+   Row 7: ['', '', 'שחייה', 'איגוד השחייה בישראל', 'הפועל שחייני הנגב', '', '', '']
+         Links: ['/Clubs/Edit/14387?seasonId=1605&unionId=67&showAlerts=true&roleType=clubmgr']
+   Row 8: ['', '', 'שחייה', 'איגוד השחייה בישראל', '', 'ליגה צעירים מחוז דרום- מח', '25/10/2024', '25/10/2024']
+         Links: ['/Leagues/Edit/11377?seasonId=1605&roleType=leaguemgr']
+   Row 9: ['', '', 'שחייה', 'איגוד השחייה בישראל', '', "ליגה נוער ובוגרים מס' 1 מ", '02/11/2024', '02/11/2024']
+         Links: ['/Leagues/Edit/11406?seasonId=1605&roleType=leaguemgr']
+   Row 10: ['', '', 'שחייה', 'איגוד השחייה בישראל', '', "ליגה צעירים מס' 3 מחוז דר", '14/12/2024', '14/12/2024']
+         Links: ['/Leagues/Edit/11425?seasonId=1605&roleType=leaguemgr']
+   Row 11: ['', '', 'שחייה', 'איגוד השחייה בישראל', '', "ליגה צעירים מס' 2 מחוז דר", '16/11/2024', '16/11/2024']
+         Links: ['/Leagues/Edit/11426?seasonId=1605&roleType=leaguemgr']
+   Row 12: ['', '', 'שחייה', 'איגוד השחייה בישראל', '', "ליגה נוער ובוגרים מס' 2 מ", '07/12/2024', '07/12/2024']
+         Links: ['/Leagues/Edit/11552?seasonId=1605&roleType=leaguemgr']
+   Row 13: ['', '', 'שחייה', 'איגוד השחייה בישראל', '', "ליגה נוער ובוגרים מס' 3 מ", '08/02/2025', '08/02/2025']
+         Links: ['/Leagues/Edit/11841?seasonId=1605&roleType=leaguemgr']
+   Row 14: ['', '', 'שחייה', 'איגוד השחייה בישראל', '', 'ליגה נוער ובוגרים מחוז דר', '15/03/2025', '15/03/2025']
+         Links: ['/Leagues/Edit/12105?seasonId=1605&roleType=leaguemgr']
+
+======================================================================
+🔘 Buttons and Forms (READ-ONLY - just listing)
+======================================================================
+
+Buttons: 5
+   - ×: 
+   - סגור: 
+   - ×Close: 
+   - בטל: 
+   - אשר פעולה: 
+
+Forms: 0
+
+======================================================================
+🔍 Looking for Data Attributes and JavaScript
+======================================================================
+
+Data attributes found: 4
+   data-remote: ['/Search/FindPlayerByNav']
+   data-link: ['/Players/Edit']
+   data-dismiss: ['modal']
+   data-account: ['qpdKqwUKio']
+
+📜 Inline Scripts (looking for URLs and functions):
+
+URLs found in scripts:
+   /Admin/GetCurrentSeason
+   /Admin/SetUserTheme
+   /Common/SetCulture
+
+Interesting functions:
+   getItem()
+   loadHashLastTab()
+   open()
+   reload()
+   setNavSearch()
+
+======================================================================
+🔎 Testing URL Patterns (GET only)
+======================================================================
+
+Testing patterns...
+   (No new pages found with common patterns)
+
+======================================================================
+📊 Summary
+======================================================================
+Total links found: 58

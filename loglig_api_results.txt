@@ -1,0 +1,182 @@
+======================================================================
+🔒 SAFE READ-ONLY API EXPLORER
+======================================================================
+League: 13323, Season: 1715
+📅 Time: 2025-12-11 08:37:22
+======================================================================
+✅ Session loaded!
+
+======================================================================
+🔍 Swimming Disciplines (Events/Categories)
+======================================================================
+URL: https://loglig.com/Leagues/SwimmingDisciplines?leagueId=13323
+Status: 200
+Content-Type: text/html; charset=utf-8
+Size: 291031 bytes
+
+📊 Tables: 2
+
+   Table 1 (2 rows):
+      Row 0: ['הצגות', 'שם הצגה', 'שעת הצגה', 'מספר משחים', '', '']
+      Row 1: ['הצגת בוקרהצגת צהריים', '', '', '', 'הוסף', '']
+
+   Table 2 (13 rows):
+      Row 0: ['פרסם', 'סטאטוס', 'לדירוג', '#', 'סדר עליה', 'משחים', 'קטגוריה', "מקס' רישומים למועדון"]
+      Row 1: ['', '', '', '70193', '', '50 גב', 'בנות 9-11', '']
+      Row 2: ['', '', '', '70194', '', '50 גב', 'בנים 9-11', '']
+      Row 3: ['', '', '', '70195', '', '100 מעורב אישי', 'בנות 12-13', '']
+      Row 4: ['', '', '', '70196', '', '100 מעורב אישי', 'בנים 12-14', '']
+
+📝 Forms: 19
+
+🔗 Links: 68
+   יצא פרטי תחרות לשעון: /Leagues/ExportCompetitionToElectronicWatch?leagueId=13323
+   יצא רשימת משתתפים לשעון: /Leagues/ExportEntryListToElectronicWatch?leagueId=13323
+   יצא רשימת זינוק לשעון: /Leagues/ExportStartListToElectronicWatch?leagueId=13323
+   קליטת קובץ תוצאות: /Leagues/ImportElecWatchFileStart?leagueId=13323
+   יצוא משחים לתחרות: /Leagues/DownloadCompetitionDiscipline?leagueId=13323
+   קישור חיצוני: https://loglig.com:2053/LeagueTable/AthleticsDisciplines/13323
+   : /Clubs/AthleticsRegistrationList?leagueId=13323&seasonId=1715&initSelectForm=False
+   Start list: /Leagues/GenerateSwimmingAllStartList?competitionId=13323
+   : /Clubs/AthleticsRegistrationList?leagueId=13323&disciplineId=70193&seasonId=1715&categoryId=8908
+   עריכת זמני מינימום: /Leagues/MinimumResultByAgeCategories/checkMinResult_70193?competitionId=13323&competitionDisciplineId=70193
+   : /Leagues/UpdateDiscipline/70193
+   יצא Start list: /Leagues/GenerateSwimmingStartList/70193?isSwimming=True
+   ייבוא ​​תוצאות מאקסל: /Leagues/ImportSwimmingExcelResults?competitionDisciplineId=70193
+   : /Clubs/AthleticsRegistrationList?leagueId=13323&disciplineId=70194&seasonId=1715&categoryId=8909
+   עריכת זמני מינימום: /Leagues/MinimumResultByAgeCategories/checkMinResult_70194?competitionId=13323&competitionDisciplineId=70194
+
+======================================================================
+🔍 League Details
+======================================================================
+URL: https://loglig.com/Leagues/Details/13323?isTennisCompetition=0&sectionAliasRead=Swimming
+Status: 200
+Content-Type: text/html; charset=utf-8
+Size: 127311 bytes
+
+📊 Tables: 7
+
+   Table 1 (2 rows):
+      Row 0: ['תאריך התחלה', 'תאריך סיום', '']
+      Row 1: ['הוסף']
+
+   Table 2 (2 rows):
+      Row 0: ['תאריך התחלה', 'תאריך סיום', 'סכום', 'קוד מוצר', 'לא חברי איגוד', '']
+      Row 1: ['הוסף']
+
+   Table 3 (2 rows):
+      Row 0: ['קופון', 'סכום', 'סוג הנחה', '']
+      Row 1: ['הוסף']
+
+📝 Forms: 1
+
+🔗 Links: 12
+   דוח תשלום אגודה: /Leagues/ClubPaymentReport?leagueId=13323&seasonId=1715&UnionId=67
+   : /Leagues/DeleteImage?leagueId=13323&image=Logo
+   : /Leagues/DeleteImage?leagueId=13323&image=LogoSponsor
+   : /Leagues/DeleteImage?leagueId=13323&image=Image
+   : /Leagues/ShowDoc/2636
+   : /Leagues/DeleteDoc?leagueId=13323&seasonId=1715&docId=2636
+   : /Leagues/DeleteImage?leagueId=13323&image=ResultsPdf
+   : /Leagues/DeleteImage?leagueId=13323&image=FullResultsPdf
+
+======================================================================
+🔍 Swimming Rankings
+======================================================================
+URL: https://loglig.com/LeagueRank/SwimmingRankedStandings/13323?seasonId=1715&unionId=67
+Status: 200
+Content-Type: text/html; charset=utf-8
+Size: 12 bytes
+
+📊 Tables: 0
+
+📝 Forms: 0
+
+🔗 Links: 0
+
+======================================================================
+🔍 Position Settings (may have heat/lane info)
+======================================================================
+URL: https://loglig.com/LeagueRank/LoadPositionSettings?leagueId=13323&seasonId=1715
+Status: 200
+Content-Type: text/html; charset=utf-8
+Size: 3376 bytes
+
+📊 Tables: 1
+
+   Table 1 (2 rows):
+      Row 0: ['מיקום', "נק'", '', '']
+      Row 1: ['', '', 'הוסף']
+
+📝 Forms: 1
+
+🔗 Links: 0
+
+======================================================================
+🔍 Worker List
+======================================================================
+URL: https://loglig.com/Jobs/WorkerList/13323?logicalName=League&seasonId=1715
+Status: 200
+Content-Type: text/html; charset=utf-8
+Size: 67942 bytes
+
+📊 Tables: 1
+
+   Table 1 (4 rows):
+      Row 0: ['', '#', 'ת"ז', 'שם', 'תפקיד', 'אימייל', 'טלפון', 'תאריך לידה']
+      Row 1: ['', '112272', '027776178', 'מורן פרייבך', 'מנהל ליגהשופטמנהל תח', 'moran.gds@nahaloz.co', '0545656312', '25/08/1970']
+      Row 2: ['', '111330', '039504071', 'מיכל גזית', 'מנהל ליגהשופטמנהל תח', 'gazitmichal@gmail.co', '0546614322', '20/12/1983']
+      Row 3: ['- בחר -מנהל ליגהשופט']
+
+📝 Forms: 1
+
+🔗 Links: 4
+   : /Jobs/CreateWorker?relevantEntityId=13323&logicalName=League&seasonId=1715&unionId=67&leagueId=13323&showAll=False
+   הקצאת שופטים: /Jobs/AssignReferees?LeagueId=13323&UnionId=67&SeasonId=1715
+   : /Jobs/EditWorkerBase/112272?relevantEntityId=13323&logicalName=League&seasonId=1715&showAll=False&SectionAlias=Swimming
+   : /Jobs/EditWorkerBase/111330?relevantEntityId=13323&logicalName=League&seasonId=1715&showAll=False&SectionAlias=Swimming
+
+======================================================================
+🔍 League Galleries
+======================================================================
+URL: https://loglig.com/Leagues/LeagueGalleries?leagueId=13323
+Status: 200
+Content-Type: N/A
+Size: 0 bytes
+
+📊 Tables: 0
+
+📝 Forms: 0
+
+🔗 Links: 0
+
+======================================================================
+🔍 Schedules List
+======================================================================
+URL: https://loglig.com/Schedules/List
+Status: 500
+Content-Type: text/html
+Size: 75 bytes
+
+======================================================================
+🌐 Trying External Results Page
+======================================================================
+URL: https://loglig.com:2053/LeagueTable/Index?id=13323&seasonId=1715&union=67
+Status: 200
+
+📊 Tables: 0
+
+📝 Forms: 0
+
+🔗 Links: 7
+   : /Common/SetCulture?lang=he
+   : /Common/SetCulture?lang=en
+   : /Common/SetCulture?lang=uk
+   : /Common/SetCulture?lang=fr
+   : /Common/SetCulture?lang=es
+   לוח משחקים: /LeagueTable/Schedules/13323?seasonId=1715
+   Powered By: https://loglig.com
+
+======================================================================
+📊 Summary
+======================================================================

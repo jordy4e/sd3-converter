@@ -1,0 +1,95 @@
+======================================================================
+🔒 SAFE READ-ONLY LEAGUE EXPLORER
+======================================================================
+⚠️ Safety: Only GET requests, no modifications
+📅 Time: 2025-12-11 08:36:27
+======================================================================
+
+🔄 Loading saved session...
+   Session loaded, checking validity...
+✅ Session is valid!
+
+======================================================================
+🏊 Exploring League: 13323
+======================================================================
+URL: https://loglig.com/Leagues/Edit/13323?seasonId=1715&roleType=leaguemgr
+
+📄 Page Title: Loglig- Administrative Panel
+
+======================================================================
+📑 Tabs/Sections Found:
+======================================================================
+   📌 מידע: #details
+   📌 בעל תפקיד: #userstab
+   📌 קטגוריות: #disciplines
+   📌 טבלה: #leaguerank
+   📌 התראות: #notifications
+   📌 גלרייה: #gallery
+   📌 מידע: #details
+   📌 בעל תפקיד: #userstab
+   📌 קטגוריות: #disciplines
+   📌 טבלה: #leaguerank
+   📌 התראות: #notifications
+   📌 גלרייה: #gallery
+
+======================================================================
+🔗 All Links on Page:
+======================================================================
+
+🏊 Event/Race related links (0):
+
+📥 Export/Download links (0):
+
+📋 Other links (5):
+   - ראשי: /
+   - חפש: /Search
+   - התנתק: /Common/Logout
+   - : /
+   - קישור חיצוני: https://loglig.com:2053/LeagueTable/Index?id=13323&seasonId=1715&union=67
+
+======================================================================
+📊 Tables Found:
+======================================================================
+Total tables: 0
+
+======================================================================
+📝 Forms Found:
+======================================================================
+Total forms: 3
+
+   Form: 
+   Action: /LeagueRank/ExportSwimmingLeagueRanksToExcel/13323?seasonId=1715&unionId=67&rprtType=%D7%96%D7%9B%D7%A8&genderId=1, Method: post
+      submit: excelBtnExp = 
+
+   Form: 
+   Action: /LeagueRank/ExportSwimmingLeagueRanksToExcel/13323?seasonId=1715&unionId=67&rprtType=%D7%A0%D7%A7%D7%91%D7%94&genderId=0, Method: post
+      submit: excelBtnExp = 
+
+   Form: 
+   Action: /LeagueRank/ExportSwimmingLeagueRanksToExcel/13323?seasonId=1715&unionId=67&rprtType=%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F, Method: post
+      submit: excelBtnExp = 
+
+======================================================================
+📜 API Endpoints in Scripts:
+======================================================================
+   /Admin/GetCurrentSeason
+   /Admin/SetUserTheme
+   /Common/SetCulture
+   /Jobs/WorkerList/13323?logicalName=League&seasonId=1715
+   /LeagueRank/ChangePlayerPositionSettingsStatus
+   /LeagueRank/ChangePositionSettingsStatus
+   /LeagueRank/GymnasticsCompetitionStanding
+   /LeagueRank/LoadPositionSettings?leagueId=13323&seasonId=1715
+   /LeagueRank/LoadPositionSettings?leagueId=13323&seasonId=1715&isForPlayer=True
+   /LeagueRank/SwimmingRankedStandings/13323?seasonId=1715&unionId=67
+   /LeagueRank/ToggleSwimmingPointSettings?leagueId=13323
+   /LeagueRank/UpdateFixedFinals
+   /LeagueRank/UpdateRankedStandingCorrection
+   /LeagueRank/UpdateRelaysDoublePoints
+   /Leagues/Details/13323?isTennisCompetition=0&sectionAliasRead=Swimming
+   /Leagues/GetHorseCompetitionClasses
+   /Leagues/GetHorseCompetitionResultsCompetitors
+   /Leagues/LeagueGalleries?leagueId=13323
+   /Leagues/SwimmingDisciplines?leagueId=13323
+   /Notifications/Add?entityId=13323&logicalName=League&seasonId=1715
+   /Schedules/List
